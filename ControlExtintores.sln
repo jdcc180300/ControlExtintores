@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ControlExtintores", "ControlExtintores.csproj", "{241ACF02-E567-4661-9B98-0B11621F6482}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{241ACF02-E567-4661-9B98-0B11621F6482}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{241ACF02-E567-4661-9B98-0B11621F6482}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{241ACF02-E567-4661-9B98-0B11621F6482}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{241ACF02-E567-4661-9B98-0B11621F6482}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F95F08AC-1E79-4A45-A737-BA0938FC6833}
+	EndGlobalSection
+EndGlobal

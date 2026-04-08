@@ -1,0 +1,315 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{241ACF02-E567-4661-9B98-0B11621F6482}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ControlExtintores</RootNamespace>
+    <AssemblyName>ControlExtintores</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>fire-extinguisher.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="IronBarCode, Version=2022.8.0.8024, Culture=neutral, PublicKeyToken=b971bb3971bdf306, processorArchitecture=MSIL">
+      <HintPath>packages\BarCode.2022.8.8024\lib\net40\IronBarCode.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp">
+      <HintPath>..\..\..\..\..\..\..\CSFiles\Cue4Suite\CtrlEmpleados\CtrlEmpleados\bin\Debug\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI">
+      <HintPath>..\..\..\..\..\..\..\CSFiles\Cue4Suite\CtrlEmpleados\CtrlEmpleados\bin\Debug\NPOI.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AsingComp\AddDateRegRevS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsingComp\AddDateRegRevS.Designer.cs">
+      <DependentUpon>AddDateRegRevS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsingComp\AddNewAsingExt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsingComp\AddNewAsingExt.Designer.cs">
+      <DependentUpon>AddNewAsingExt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsingComp\AddNewDetRegRev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsingComp\AddNewDetRegRev.Designer.cs">
+      <DependentUpon>AddNewDetRegRev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsingComp\AddNewDetRegRevS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsingComp\AddNewDetRegRevS.Designer.cs">
+      <DependentUpon>AddNewDetRegRevS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsingComp\AddNewRegRev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsingComp\AddNewRegRev.Designer.cs">
+      <DependentUpon>AddNewRegRev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsingComp\CompAsing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsingComp\CompAsing.Designer.cs">
+      <DependentUpon>CompAsing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsingComp\DetRegRev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsingComp\DetRegRev.Designer.cs">
+      <DependentUpon>DetRegRev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsingComp\EditFechasRegRev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsingComp\EditFechasRegRev.Designer.cs">
+      <DependentUpon>EditFechasRegRev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsingComp\ExtAsigned.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsingComp\ExtAsigned.Designer.cs">
+      <DependentUpon>ExtAsigned.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsingComp\PrintCompany.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsingComp\PrintCompany.Designer.cs">
+      <DependentUpon>PrintCompany.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AsingComp\PrintReportAreaVeh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AsingComp\PrintReportAreaVeh.Designer.cs">
+      <DependentUpon>PrintReportAreaVeh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChangePass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChangePass.Designer.cs">
+      <DependentUpon>ChangePass.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataAccess\DA_AreaVeh.cs" />
+    <Compile Include="DataAccess\DA_ExportReports.cs" />
+    <Compile Include="DataAccess\DA_UserPermision.cs" />
+    <Compile Include="ExportReports\ExportToPDF.cs" />
+    <Compile Include="ExtVehArea\AddNewArea.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExtVehArea\AddNewArea.Designer.cs">
+      <DependentUpon>AddNewArea.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExtVehArea\InfoArea.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExtVehArea\InfoArea.Designer.cs">
+      <DependentUpon>InfoArea.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExtVehArea\InfoExt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExtVehArea\InfoExt.Designer.cs">
+      <DependentUpon>InfoExt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InicioSesion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InicioSesion.Designer.cs">
+      <DependentUpon>InicioSesion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainMenu.Designer.cs">
+      <DependentUpon>MainMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PreviewPDF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PreviewPDF.Designer.cs">
+      <DependentUpon>PreviewPDF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="QRGenerator\CreateQRAreaVeh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QRGenerator\CreateQRAreaVeh.Designer.cs">
+      <DependentUpon>CreateQRAreaVeh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QRGenerator\CreateQRComp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QRGenerator\CreateQRComp.Designer.cs">
+      <DependentUpon>CreateQRComp.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AsingComp\AddDateRegRevS.resx">
+      <DependentUpon>AddDateRegRevS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsingComp\AddNewAsingExt.resx">
+      <DependentUpon>AddNewAsingExt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsingComp\AddNewDetRegRev.resx">
+      <DependentUpon>AddNewDetRegRev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsingComp\AddNewDetRegRevS.resx">
+      <DependentUpon>AddNewDetRegRevS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsingComp\AddNewRegRev.resx">
+      <DependentUpon>AddNewRegRev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsingComp\CompAsing.resx">
+      <DependentUpon>CompAsing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsingComp\DetRegRev.resx">
+      <DependentUpon>DetRegRev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsingComp\EditFechasRegRev.resx">
+      <DependentUpon>EditFechasRegRev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsingComp\ExtAsigned.resx">
+      <DependentUpon>ExtAsigned.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsingComp\PrintCompany.resx">
+      <DependentUpon>PrintCompany.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AsingComp\PrintReportAreaVeh.resx">
+      <DependentUpon>PrintReportAreaVeh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChangePass.resx">
+      <DependentUpon>ChangePass.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExtVehArea\AddNewArea.resx">
+      <DependentUpon>AddNewArea.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExtVehArea\InfoArea.resx">
+      <DependentUpon>InfoArea.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExtVehArea\InfoExt.resx">
+      <DependentUpon>InfoExt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InicioSesion.resx">
+      <DependentUpon>InicioSesion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenu.resx">
+      <DependentUpon>MainMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PreviewPDF.resx">
+      <DependentUpon>PreviewPDF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="QRGenerator\CreateQRAreaVeh.resx">
+      <DependentUpon>CreateQRAreaVeh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QRGenerator\CreateQRComp.resx">
+      <DependentUpon>CreateQRComp.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="fire-extinguisher.ico" />
+    <None Include="Resources\calendar.png" />
+    <None Include="Resources\qr24.png" />
+    <None Include="Resources\printer.png" />
+    <None Include="Resources\pdf24.png" />
+    <None Include="Resources\ControlExtLogo.png" />
+    <None Include="Resources\eye1.png" />
+    <None Include="Resources\padlock24.png" />
+    <None Include="Resources\user24.png" />
+    <None Include="Resources\Sin título.png" />
+    <None Include="Resources\hidden.png" />
+    <None Include="Resources\eye.png" />
+    <None Include="Resources\mantenimiento-extintores-abc1.jpg" />
+    <None Include="Resources\view.png" />
+    <None Include="Resources\add-file.png" />
+    <None Include="Resources\diskette1.png" />
+    <None Include="Resources\search.png" />
+    <None Include="Resources\carpeta24.png" />
+    <None Include="Resources\ext-de-inc24.png" />
+    <None Include="Resources\sign.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
